@@ -21,7 +21,12 @@ uv run python -m cintel.rolling_monitor
 uv run pytest
 ```
 
-The starter pipeline writes its rolling averages to `artifacts/rolling_metrics.csv`.
+The starter pipeline reads 60 observations at five-minute intervals and
+writes the original values and rolling means to `artifacts/rolling_metrics.csv`.
+With the original three-observation window, the first two rolling rows are
+blank. At 11:15, the rolling means reached 226.67 requests, 11.00 errors, and
+7,600.00 ms of total latency per observation. The raw request count peaked one
+observation earlier, at 235 requests at 11:10.
 
 ## Developer Tools
 
