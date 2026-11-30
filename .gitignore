@@ -360,6 +360,9 @@ lake-packages/
 
 # === Generated files for supported repositories ===
 
+# Local rolling-monitor runs can recreate these outputs.
+/artifacts/
+
 # WHY: Generated analytics and guide-context artifacts should be rebuilt rather
 # than committed.
 # NOTE: These entries are harmless in repositories that do not generate them.
