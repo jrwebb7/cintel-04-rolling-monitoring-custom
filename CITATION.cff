@@ -1,46 +1,26 @@
-# ============================================================
-# CITATION.cff (How to cite this project)
-# ============================================================
-
-# REQ.UNIVERSAL: Professional open projects SHOULD include CITATION.cff.
-# WHY: Support correct citation and attribution.
-# ALT: Internal or private repositories may omit citation metadata.
-# CUSTOM: Update author, repository, license, and keyword fields as needed.
-# USAGE: See https://citation-file-format.github.io/ for details.
-
 cff-version: "1.2.0"
 message: "If using this project, please cite it as described in this file."
 type: software
-
-title: cintel-04-rolling-monitoring
-date-released: "2026-03-06"
-
+title: Fellowship Onboarding Backlog Monitor
 authors:
-  - family-names: Case
-    given-names: Denise M.
-    orcid: "https://orcid.org/0000-0001-6165-7389"
-    affiliation: "Northwest Missouri State University, USA"
-
-repository-code: "https://github.com/denisecase/cintel-04-rolling-monitoring"
-url: "https://github.com/denisecase/cintel-04-rolling-monitoring"
+  - family-names: Webb
+    given-names: James
+repository-code: "https://github.com/jrwebb7/cintel-04-rolling-monitoring-custom"
+url: "https://jrwebb7.github.io/cintel-04-rolling-monitoring-custom/"
 license: MIT
-
 abstract: |
-  Continuous Intelligence Example Project 4 - Rolling Monitoring.
-  Demonstrates professional Python project structure and workflows.
-
+  Compares three- and five-workday rolling averages of a simulated
+  fellowship onboarding backlog.
 keywords:
-  - data analytics
+  - fellowship onboarding
   - continuous intelligence
-  - rolling monitoring
-  - professional workflows
-  - reproducible workflows
-  - software quality
-  - git
-  - github
-  - prek
-  - python
-  - ruff
-  - ty
-  - uv
-  - zensical
+  - time series
+  - rolling averages
+  - Python
+references:
+  - type: software
+    title: cintel-04-rolling-monitoring
+    authors:
+      - family-names: Case
+        given-names: Denise M.
+    repository-code: "https://github.com/denisecase/cintel-04-rolling-monitoring"

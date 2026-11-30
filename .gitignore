@@ -275,6 +275,7 @@ coverage.lcov
 
 # WHY: Jupyter notebook checkpoint state is generated.
 .ipynb_checkpoints/
+__marimo__/
 
 # REQ: Do NOT git ignore layouts/ when using marimo custom layouts.
 # WHY: Marimo layout files are project source and should be version controlled.
