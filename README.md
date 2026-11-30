@@ -28,6 +28,22 @@ blank. At 11:15, the rolling means reached 226.67 requests, 11.00 errors, and
 7,600.00 ms of total latency per observation. The raw request count peaked one
 observation earlier, at 235 requests at 11:10.
 
+## Window Size Experiment
+
+I kept the starter dataset and calculations fixed and changed the window
+from three to five observations. I expected the five-observation window
+to need two additional rows before producing an average and to smooth
+the request spike more heavily.
+
+| Window | First rolling result | Peak rolling requests |
+| --- | --- | --- |
+| 3 observations | 08:10, after 2 blank rows | 226.67 at 11:15 |
+| 5 observations | 08:20, after 4 blank rows | 214.00 at 11:20 |
+
+The longer window reduced the peak and shifted it one five-minute interval
+later. The timestamps, raw measurements, and 60-row count matched across
+both runs.
+
 ## Developer Tools
 
 The project uses Polars for data analysis, marimo for the interactive app,
